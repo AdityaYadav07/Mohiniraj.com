@@ -1,0 +1,138 @@
+
+import logo from '../../assets/logo.webp';
+
+export function Navbar() {
+  return `
+    <nav class="mohiniraj-navbar navbar navbar-expand-lg">
+      <div class="container">
+
+        <!-- Brand -->
+        <a class="navbar-brand mohiniraj-brand" href="/">
+          <img src="${logo}" alt="Mohiniraj Logo" class="brand-logo" />
+
+          <span class="brand-divider"></span>
+          <span class="brand-title">मोहिनीराज</span>
+        </a>
+
+        <!-- Mobile Actions: Cart + Toggle -->
+        <div class="mobile-navbar-actions">
+
+          <a href="/cart.html" class="navbar-cart" aria-label="Shopping Cart">
+            <i class="bi bi-bag"></i>
+            <span class="navbar-cart-count">0</span>
+          </a>
+
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#mohinirajMenu"
+            aria-controls="mohinirajMenu"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+        </div>
+
+        <!-- Navigation -->
+        <div class="collapse navbar-collapse" id="mohinirajMenu">
+
+          <ul class="navbar-nav mx-auto">
+
+            <li class="nav-item">
+              <a class="nav-link" href="/">
+                <i class="bi bi-house-door"></i>
+                <span>Home</span>
+              </a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="/designs">
+                <i class="bi bi-grid"></i>
+                <span>Shop Stencils</span>
+              </a>
+            </li>
+
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle"
+                href="/about.html"
+                role="button"
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+              >
+                <i class="bi bi-info-circle"></i>
+                <span>About Us</span>
+              </a>
+
+              <ul class="dropdown-menu mohiniraj-dropdown">
+                <li>
+                  <a class="dropdown-item" href="/about.html">
+                    <i class="bi bi-book"></i> Our Story
+                  </a>
+                </li>
+                <li>
+                  <a class="dropdown-item" href="/about.html#why-us">
+                    <i class="bi bi-star"></i> Why Mohiniraj
+                  </a>
+                </li>
+                
+              </ul>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="/blog.html">
+                <i class="bi bi-journal-text"></i>
+                <span>Blog</span>
+              </a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="/#contact">
+                <i class="bi bi-telephone"></i>
+                <span>Contact Us</span>
+              </a>
+            </li>
+
+          </ul>
+
+          <!-- Desktop Actions -->
+          <div class="navbar-actions desktop-navbar-actions">
+
+            <a href="/cart.html" class="navbar-cart" aria-label="Shopping Cart">
+              <i class="bi bi-bag"></i>
+              <span class="navbar-cart-count">0</span>
+            </a>
+
+            <a
+              href="https://wa.me/91YOURNUMBER"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="whatsapp-enquiry-btn"
+            >
+              <i class="bi bi-whatsapp"></i>
+              <span>Enquire on WhatsApp</span>
+            </a>
+
+          </div>
+
+          <!-- Mobile WhatsApp -->
+          <div class="mobile-whatsapp">
+            <a
+              href="https://wa.me/91YOURNUMBER"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="whatsapp-enquiry-btn"
+            >
+              <i class="bi bi-whatsapp"></i>
+              <span>Enquire on WhatsApp</span>
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </nav>
+  `;
+}
