@@ -8,6 +8,10 @@
   <meta name="theme-color" content="#3F1219" />
   <meta name="description" content="Discover premium Mohiniraj rangoli stencils and create beautiful traditional rangoli designs with ease." />
 
+  <link rel="icon" type="image/svg+xml" href="/favicon-rounded.svg" />
+  <link rel="shortcut icon" type="image/webp" href="/logo.webp" />
+  <link rel="apple-touch-icon" href="/logo.webp" />
+
   <title>Mohiniraj | Premium Rangoli Stencils</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -17,10 +21,21 @@
 <link rel="stylesheet" href="/src/css/style.css">
 <link rel="stylesheet" href="/src/css/header.css">
 <link rel="stylesheet" href="/src/css/navbar.css">
+<link rel="stylesheet" href="/src/css/footer.css">
+<link rel="stylesheet" href="/src/css/blog.css">
+<link rel="stylesheet" href="/src/css/cta.css">
 
 </head>
 
 <body>
+
+  <!-- Page Loader -->
+  <div id="site-loader" class="site-loader" role="status" aria-live="polite" aria-label="Loading Mohiniraj">
+    <div class="loader-inner">
+      <span class="loader-brand">मोहिनीराज</span>
+      <span class="loader-rangoli" aria-hidden="true"></span>
+    </div>
+  </div>
 
   <!-- Header -->
   <div id="header-root"></div>
@@ -54,9 +69,9 @@
               </div>
 
               <h1>
-                <span class="heading-highlight">72+ Beautiful</span>
-                Rangoli Designs
-                <span class="heading-gold">with Mohiniraj Stencils</span>
+                Beautiful Rangoli Stencils
+                <span class="heading-highlight">for Every Home</span>
+                <span class="heading-gold">and Festival</span>
               </h1>
 
               <p class="hero-description">
@@ -94,8 +109,8 @@
             <div class="hero-image-wrapper">
               <div class="hero-image-frame">
                 <img
-                  src="/assets/hero-rangoli-1.webp"
-                  alt="Traditional floral rangoli design with diya"
+                  src="/assets/hero-rangoli-1.jpg"
+                  alt="Elegant Diwali rangoli made with flower petals"
                   class="hero-image"
                 />
               </div>
@@ -122,9 +137,9 @@
               </div>
 
               <h2>
-                Make Every
-                <span class="heading-highlight">Festival Special</span>
-                <span class="heading-gold">with Beautiful Rangoli</span>
+                Easy Rangoli Designs
+                <span class="heading-highlight">for Festivals</span>
+                <span class="heading-gold">and Celebrations</span>
               </h2>
 
               <p class="hero-description">
@@ -162,7 +177,7 @@
             <div class="hero-image-wrapper">
               <div class="hero-image-frame">
                 <img
-                  src="/assets/hero-rangoli-2.webp"
+                  src="/assets/hero-rangoli-2.jpg"
                   alt="Festive rangoli stencil decoration"
                   class="hero-image"
                   loading="lazy"
@@ -191,9 +206,9 @@
               </div>
 
               <h2>
-                Tradition Meets
-                <span class="heading-highlight">Modern Creativity</span>
-                <span class="heading-gold">Discover Mohiniraj</span>
+                Reusable Rangoli Stencils
+                <span class="heading-highlight">for Stunning</span>
+                <span class="heading-gold">Everyday Designs</span>
               </h2>
 
               <p class="hero-description">
@@ -231,7 +246,7 @@
             <div class="hero-image-wrapper">
               <div class="hero-image-frame">
                 <img
-                  src="/assets/hero-rangoli-3.webp"
+                  src="/assets/hero-rangoli-3.jpg"
                   alt="Elegant rangoli stencil artwork"
                   class="hero-image"
                   loading="lazy"
@@ -353,6 +368,9 @@
 
 <section class="service-categories-section" id="service-categories">
 
+  <div class="service-section-rangoli service-section-rangoli-left" aria-hidden="true"></div>
+  <div class="service-section-rangoli service-section-rangoli-right" aria-hidden="true"></div>
+
   <div class="container">
 
     <!-- Section Heading -->
@@ -377,7 +395,7 @@
           </div>
 
           <div class="service-image">
-            <img src="/assets/metal-rangoli.webp" alt="Metal Rangoli Stencils">
+            <img src="/assets/metal-rangoli.svg" alt="Metal rangoli stencil with a golden floral pattern" loading="lazy" width="400" height="400">
           </div>
 
           <div class="service-rangoli-blob"></div>
@@ -396,7 +414,7 @@
           </div>
 
           <div class="service-image">
-            <img src="/assets/wooden-rangoli.webp" alt="Wooden Rangoli Stencils">
+            <img src="/assets/wooden-rangoli.svg" alt="Wooden rangoli stencil with a carved floral design" loading="lazy" width="400" height="400">
           </div>
 
           <div class="service-rangoli-blob"></div>
@@ -415,7 +433,7 @@
           </div>
 
           <div class="service-image">
-            <img src="/assets/acrylic-rangoli.webp" alt="Acrylic Readymade Rangoli">
+            <img src="/assets/acrylic-rangoli.svg" alt="Acrylic readymade rangoli with a golden floral motif" loading="lazy" width="400" height="400">
           </div>
 
           <div class="service-rangoli-blob"></div>
@@ -427,14 +445,14 @@
         <div class="service-card service-card-four">
 
           <div class="service-card-content">
-            <h3>Your Fourth Category</h3>
-            <a href="/designs/fourth-category" class="service-btn">
+            <h3>Festive Rangoli Combos</h3>
+            <a href="/designs/festive-combos" class="service-btn">
               Shop Now <i class="bi bi-arrow-right"></i>
             </a>
           </div>
 
           <div class="service-image">
-            <img src="../assets/logo.webp" alt="Rangoli Collection">
+            <img src="/assets/festive-combo.svg" alt="Festive rangoli combo set in maroon and gold" loading="lazy" width="400" height="400">
           </div>
 
           <div class="service-rangoli-blob"></div>
@@ -619,7 +637,533 @@
 
 </section>
 
-  <script type="module" src="/src/main.js"></script>
+<!-- =========================================
+     BESTSELLERS & TOP PICKS SECTION
+========================================= -->
+
+<section class="bestseller-section" id="bestsellers">
+  <div class="bs-decoration bs-decoration-one" aria-hidden="true"></div>
+  <div class="bs-decoration bs-decoration-two" aria-hidden="true"></div>
+  <div class="bs-decoration bs-decoration-three" aria-hidden="true"></div>
+  <div class="bs-motif" aria-hidden="true">
+    <span class="bs-motif-ring"></span>
+    <span class="bs-motif-flower"></span>
+  </div>
+  <div class="bs-motif bs-motif-right" aria-hidden="true">
+    <span class="bs-motif-ring"></span>
+    <span class="bs-motif-flower"></span>
+  </div>
+
+  <div class="container">
+
+    <div class="bestseller-heading text-center" data-aos="fade-up">
+      <span class="bestseller-eyebrow">Bestsellers &amp; Top Picks</span>
+      <h2 class="bestseller-title-main">Our Most-Loved <span>Rangoli Stencils</span></h2>
+      <p class="bestseller-desc">Explore customer favorites crafted for festivals, daily rituals, and grand celebrations.</p>
+    </div>
+
+    <div class="row g-4">
+      <!-- product cards inserted -->
+      <div class="col-12 col-sm-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+        <article class="bs-card">
+          <div class="bs-img-wrap">
+            <span class="bs-img-rangoli" aria-hidden="true"></span>
+            <span class="bs-badge"><i class="bi bi-star-fill"></i> Bestseller</span>
+            <button type="button" class="bs-fav-btn" aria-label="Add to favorites" aria-pressed="false" title="Add to favorites" data-tooltip="Add to wishlist"><i class="bi bi-heart"></i></button>
+            <img src="/assets/products/alpana-set.svg" alt="Alpana Set reusable rangoli stencil" class="bs-img" loading="lazy" width="600" height="600">
+            <div class="bs-img-overlay"><a href="#" class="bs-view-btn">View Details <i class="bi bi-arrow-right"></i></a></div>
+          </div>
+          <div class="bs-body">
+            <p class="bs-category">Symbolic Patterns</p>
+            <h3 class="bs-name">Alpana Set</h3>
+            <p class="bs-size"><i class="bi bi-rulers"></i> 9.5&quot; Inch X 8&quot; Inch</p>
+            <hr class="bs-divider">
+            <div class="bs-price-wrap"><span class="bs-price-old">₹299</span><span class="bs-price-new">₹199</span></div>
+            <p class="bs-extra">Extra at actual cost</p>
+            <hr class="bs-divider bs-divider-actions">
+            <div class="bs-actions">
+              <a href="#" class="bs-btn bs-btn-cart" aria-label="Add Alpana Set to cart"><i class="bi bi-cart3"></i><span>Add to Cart</span></a>
+              <a href="#" class="bs-btn bs-btn-buy">Buy Now</a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="col-12 col-sm-6 col-lg-4" data-aos="fade-up" data-aos-delay="150">
+        <article class="bs-card">
+          <div class="bs-img-wrap">
+            <span class="bs-img-rangoli" aria-hidden="true"></span>
+            <span class="bs-badge"><i class="bi bi-star-fill"></i> Bestseller</span>
+            <button type="button" class="bs-fav-btn" aria-label="Add to favorites" aria-pressed="false" title="Add to favorites" data-tooltip="Add to wishlist"><i class="bi bi-heart"></i></button>
+            <img src="/assets/products/border-patti-a1.svg" alt="Border Patti A 1 reusable rangoli stencil" class="bs-img" loading="lazy" width="600" height="600">
+            <div class="bs-img-overlay"><a href="#" class="bs-view-btn">View Details <i class="bi bi-arrow-right"></i></a></div>
+          </div>
+          <div class="bs-body">
+            <p class="bs-category">Symbolic Patterns</p>
+            <h3 class="bs-name">Border Patti (A 1)</h3>
+            <p class="bs-size"><i class="bi bi-rulers"></i> 12&quot; Inch X 3&quot; Inch</p>
+            <hr class="bs-divider">
+            <div class="bs-price-wrap"><span class="bs-price-old">₹249</span><span class="bs-price-new">₹175</span></div>
+            <p class="bs-extra">Extra at actual cost</p>
+            <hr class="bs-divider bs-divider-actions">
+            <div class="bs-actions">
+              <a href="#" class="bs-btn bs-btn-cart" aria-label="Add Border Patti A 1 to cart"><i class="bi bi-cart3"></i><span>Add to Cart</span></a>
+              <a href="#" class="bs-btn bs-btn-buy">Buy Now</a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="col-12 col-sm-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+        <article class="bs-card">
+          <div class="bs-img-wrap">
+            <span class="bs-img-rangoli" aria-hidden="true"></span>
+            <span class="bs-badge"><i class="bi bi-star-fill"></i> Bestseller</span>
+            <button type="button" class="bs-fav-btn" aria-label="Add to favorites" aria-pressed="false" title="Add to favorites" data-tooltip="Add to wishlist"><i class="bi bi-heart"></i></button>
+            <img src="/assets/products/kolam-set-12.svg" alt="Kolam Set of 12 reusable rangoli stencil" class="bs-img" loading="lazy" width="600" height="600">
+            <div class="bs-img-overlay"><a href="#" class="bs-view-btn">View Details <i class="bi bi-arrow-right"></i></a></div>
+          </div>
+          <div class="bs-body">
+            <p class="bs-category">South Indian Kolam</p>
+            <h3 class="bs-name">Kolam Set of 12</h3>
+            <p class="bs-size"><i class="bi bi-rulers"></i> 15&quot; Inch X 10&quot; Inch</p>
+            <hr class="bs-divider">
+            <div class="bs-price-wrap"><span class="bs-price-old">₹749</span><span class="bs-price-new">₹575</span></div>
+            <p class="bs-extra">Extra at actual cost</p>
+            <hr class="bs-divider bs-divider-actions">
+            <div class="bs-actions">
+              <a href="#" class="bs-btn bs-btn-cart" aria-label="Add Kolam Set of 12 to cart"><i class="bi bi-cart3"></i><span>Add to Cart</span></a>
+              <a href="#" class="bs-btn bs-btn-buy">Buy Now</a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="col-12 col-sm-6 col-lg-4" data-aos="fade-up" data-aos-delay="250">
+        <article class="bs-card">
+          <div class="bs-img-wrap">
+            <span class="bs-img-rangoli" aria-hidden="true"></span>
+            <span class="bs-badge"><i class="bi bi-star-fill"></i> Bestseller</span>
+            <button type="button" class="bs-fav-btn" aria-label="Add to favorites" aria-pressed="false" title="Add to favorites" data-tooltip="Add to wishlist"><i class="bi bi-heart"></i></button>
+            <img src="/assets/products/padmaja-set-12.svg" alt="Padmaja Set of 12 reusable rangoli stencil" class="bs-img" loading="lazy" width="600" height="600">
+            <div class="bs-img-overlay"><a href="#" class="bs-view-btn">View Details <i class="bi bi-arrow-right"></i></a></div>
+          </div>
+          <div class="bs-body">
+            <p class="bs-category">Padmja</p>
+            <h3 class="bs-name">Padmaja Set of 12</h3>
+            <p class="bs-size"><i class="bi bi-rulers"></i> 10&quot; Inch X 7&quot; Inch</p>
+            <hr class="bs-divider">
+            <div class="bs-price-wrap"><span class="bs-price-old">₹599</span><span class="bs-price-new">₹449</span></div>
+            <p class="bs-extra">Extra at actual cost</p>
+            <hr class="bs-divider bs-divider-actions">
+            <div class="bs-actions">
+              <a href="#" class="bs-btn bs-btn-cart" aria-label="Add Padmaja Set of 12 to cart"><i class="bi bi-cart3"></i><span>Add to Cart</span></a>
+              <a href="#" class="bs-btn bs-btn-buy">Buy Now</a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="col-12 col-sm-6 col-lg-4" data-aos="fade-up" data-aos-delay="300">
+        <article class="bs-card">
+          <div class="bs-img-wrap">
+            <span class="bs-img-rangoli" aria-hidden="true"></span>
+            <span class="bs-badge"><i class="bi bi-star-fill"></i> Bestseller</span>
+            <button type="button" class="bs-fav-btn" aria-label="Add to favorites" aria-pressed="false" title="Add to favorites" data-tooltip="Add to wishlist"><i class="bi bi-heart"></i></button>
+            <img src="/assets/products/sanskar-bharti-set-12.svg" alt="Sanskar Bharti Set of 12 reusable rangoli stencil" class="bs-img" loading="lazy" width="600" height="600">
+            <div class="bs-img-overlay"><a href="#" class="bs-view-btn">View Details <i class="bi bi-arrow-right"></i></a></div>
+          </div>
+          <div class="bs-body">
+            <p class="bs-category">Sanskar Bharti</p>
+            <h3 class="bs-name">Sanskar Bharti Set of 12</h3>
+            <p class="bs-size"><i class="bi bi-rulers"></i> 11.5&quot; Inch X 7.5&quot; Inch</p>
+            <hr class="bs-divider">
+            <div class="bs-price-wrap"><span class="bs-price-old">₹799</span><span class="bs-price-new">₹625</span></div>
+            <p class="bs-extra">Extra at actual cost</p>
+            <hr class="bs-divider bs-divider-actions">
+            <div class="bs-actions">
+              <a href="#" class="bs-btn bs-btn-cart" aria-label="Add Sanskar Bharti Set of 12 to cart"><i class="bi bi-cart3"></i><span>Add to Cart</span></a>
+              <a href="#" class="bs-btn bs-btn-buy">Buy Now</a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="col-12 col-sm-6 col-lg-4" data-aos="fade-up" data-aos-delay="350">
+        <article class="bs-card">
+          <div class="bs-img-wrap">
+            <span class="bs-img-rangoli" aria-hidden="true"></span>
+            <span class="bs-badge"><i class="bi bi-star-fill"></i> Bestseller</span>
+            <button type="button" class="bs-fav-btn" aria-label="Add to favorites" aria-pressed="false" title="Add to favorites" data-tooltip="Add to wishlist"><i class="bi bi-heart"></i></button>
+            <img src="/assets/products/saraswati.svg" alt="Saraswati reusable rangoli stencil" class="bs-img" loading="lazy" width="600" height="600">
+            <div class="bs-img-overlay"><a href="#" class="bs-view-btn">View Details <i class="bi bi-arrow-right"></i></a></div>
+          </div>
+          <div class="bs-body">
+            <p class="bs-category">Symbolic Patterns</p>
+            <h3 class="bs-name">Saraswati</h3>
+            <p class="bs-size"><i class="bi bi-rulers"></i> 5&quot; Inch X 5&quot; Inch</p>
+            <hr class="bs-divider">
+            <div class="bs-price-wrap"><span class="bs-price-old">₹25</span><span class="bs-price-new">₹10</span></div>
+            <p class="bs-extra">Extra at actual cost</p>
+            <hr class="bs-divider bs-divider-actions">
+            <div class="bs-actions">
+              <a href="#" class="bs-btn bs-btn-cart" aria-label="Add Saraswati to cart"><i class="bi bi-cart3"></i><span>Add to Cart</span></a>
+              <a href="#" class="bs-btn bs-btn-buy">Buy Now</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <div class="bs-explore-wrap">
+      <a href="#service-categories" class="bs-explore-btn">
+        <span>Explore All Designs</span>
+        <i class="bi bi-arrow-right"></i>
+      </a>
+    </div>
+
+    <div class="bs-brand-mark" aria-hidden="true">
+      <span class="bs-brand-line"></span>
+      <span class="bs-brand-text">मोहिनीराज</span>
+      <span class="bs-brand-line"></span>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================
+     SHOP NOW CTA SECTION
+========================================= -->
+<section class="shop-cta-section" aria-labelledby="shop-cta-title">
+  <div class="container">
+    <div class="shop-cta-box" data-aos="fade-up">
+      <div class="shop-cta-rangoli shop-cta-rangoli-left" aria-hidden="true"></div>
+      <div class="shop-cta-rangoli shop-cta-rangoli-right" aria-hidden="true"></div>
+
+      <div class="shop-cta-content">
+        <h2 id="shop-cta-title" class="shop-cta-title">Explore Our New Collection of Premium Rangoli Stencils</h2>
+        <a href="#bestsellers" class="shop-cta-btn">Shop Now <i class="bi bi-bag"></i></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================
+     WHY CHOOSE US SECTION
+========================================= -->
+<section class="why-section" id="why-mohiniraj" aria-labelledby="why-title">
+  <div class="why-decoration why-decoration-one" aria-hidden="true"></div>
+  <div class="why-decoration why-decoration-two" aria-hidden="true"></div>
+  <div class="why-motif" aria-hidden="true">
+    <span class="why-motif-ring"></span>
+    <span class="why-motif-flower"></span>
+  </div>
+
+  <div class="container">
+    <div class="why-heading text-center" data-aos="fade-up">
+      <span class="why-subtitle">Why Choose Us</span>
+      <h2 id="why-title" class="why-title">Why Mohiniraj</h2>
+      <h3 class="why-tagline">Designed for Elegance, Built to Last</h3>
+      <p class="why-desc">Thousands of families trust our reusable rangoli stencils to bring precision, beauty, and tradition to every celebration &mdash; without the mess or the guesswork.</p>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-12 col-sm-6 col-lg-4" data-aos="fade-up" data-aos-delay="80">
+        <article class="why-card">
+          <span class="why-icon"><i class="bi bi-patch-check-fill"></i></span>
+          <h4 class="why-card-title">Premium, Long-Lasting Materials</h4>
+          <p class="why-card-text">Made from sturdy acrylic, high-grade MDF, and flexible polymer, our stencils keep their shape and deliver beautiful results festival after festival.</p>
+        </article>
+      </div>
+
+      <div class="col-12 col-sm-6 col-lg-4" data-aos="fade-up" data-aos-delay="140">
+        <article class="why-card">
+          <span class="why-icon"><i class="bi bi-flower1"></i></span>
+          <h4 class="why-card-title">Authentic Cultural Patterns</h4>
+          <p class="why-card-text">From Sanskar Bharti to traditional Kolam, every design is thoughtfully created to honour India's rich rangoli heritage.</p>
+        </article>
+      </div>
+
+      <div class="col-12 col-sm-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+        <article class="why-card">
+          <span class="why-icon"><i class="bi bi-stars"></i></span>
+          <h4 class="why-card-title">Clean, Precision Finish</h4>
+          <p class="why-card-text">Laser-cut edges give you crisp, even lines and smooth colour flow, so every rangoli looks neat and professional.</p>
+        </article>
+      </div>
+
+      <div class="col-12 col-sm-6 col-lg-4" data-aos="fade-up" data-aos-delay="260">
+        <article class="why-card">
+          <span class="why-icon"><i class="bi bi-lightning-charge-fill"></i></span>
+          <h4 class="why-card-title">Decorate in Minutes</h4>
+          <p class="why-card-text">Lay the stencil, add colour, and lift to reveal beautiful floor art in moments &mdash; no special artistic skills needed.</p>
+        </article>
+      </div>
+
+      <div class="col-12 col-sm-6 col-lg-4" data-aos="fade-up" data-aos-delay="320">
+        <article class="why-card">
+          <span class="why-icon"><i class="bi bi-droplet-half"></i></span>
+          <h4 class="why-card-title">Easy to Clean &amp; Store</h4>
+          <p class="why-card-text">Water-resistant surfaces wipe clean in seconds, keeping your stencils ready for the next festival or daily ritual.</p>
+        </article>
+      </div>
+
+      <div class="col-12 col-sm-6 col-lg-4" data-aos="fade-up" data-aos-delay="380">
+        <article class="why-card">
+          <span class="why-icon"><i class="bi bi-geo-alt-fill"></i></span>
+          <h4 class="why-card-title">Made in Nashik, Loved Across India</h4>
+          <p class="why-card-text">Designed and crafted locally in Nashik, then delivered with care to homes in Pune and across India.</p>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================
+     SERVICE AREAS SECTION
+========================================= -->
+<section class="service-area-section" id="service-areas" aria-labelledby="service-area-title">
+  <div class="service-area-decoration service-area-decoration-one" aria-hidden="true"></div>
+  <div class="service-area-decoration service-area-decoration-two" aria-hidden="true"></div>
+
+  <div class="container">
+    <div class="service-area-header" data-aos="fade-up">
+      <div class="service-area-header-copy">
+        <div class="service-area-label"
+             data-aos="fade-down"
+             data-aos-duration="800">
+          <i class="bi bi-flower1"></i>
+          <span>OUR SERVICE AREAS</span>
+        </div>
+
+        <h2 id="service-area-title" class="service-area-heading"
+            data-aos="fade-right"
+            data-aos-delay="100"
+            data-aos-duration="1000">
+          Bringing Artistry
+          <span>to Your</span>
+          <span class="heading-highlight">Doorstep.</span>
+        </h2>
+
+        <p class="service-area-description"
+           data-aos="fade-up"
+           data-aos-delay="200">
+          From our studio in Nashik to your home, getting the rangoli stencils you love is simple — with reliable local delivery and shipping across India.
+        </p>
+      </div>
+      <div class="service-area-motif" aria-hidden="true">
+        <span class="service-area-motif-ring"></span>
+        <span class="service-area-motif-flower"></span>
+      </div>
+    </div>
+
+    <div class="row g-4 service-area-grid">
+      <div class="col-12 col-md-6" data-aos="fade-up" data-aos-delay="100">
+        <article class="service-area-card">
+          <span class="service-area-pattern service-area-pattern-one" aria-hidden="true"></span>
+          <span class="service-area-icon"><i class="bi bi-geo-alt-fill"></i></span>
+          <span class="service-area-tag">Nashik</span>
+          <h3 class="service-area-card-title">Local Delivery in Nashik</h3>
+          <p class="service-area-card-text">Express doorstep delivery and direct store pickups available across Nashik city.</p>
+          <span class="service-area-card-line" aria-hidden="true"></span>
+        </article>
+      </div>
+
+      <div class="col-12 col-md-6" data-aos="fade-up" data-aos-delay="180">
+        <article class="service-area-card">
+          <span class="service-area-pattern service-area-pattern-two" aria-hidden="true"></span>
+          <span class="service-area-icon"><i class="bi bi-truck"></i></span>
+          <span class="service-area-tag">Pune</span>
+          <h3 class="service-area-card-title">Fast Shipping to Pune</h3>
+          <p class="service-area-card-text">Direct dispatch to Pune with quick turnaround times for festive orders.</p>
+          <span class="service-area-card-line" aria-hidden="true"></span>
+        </article>
+      </div>
+    </div>
+
+    <div class="service-area-cta" data-aos="fade-up">
+      <div class="service-area-cta-rangoli service-area-cta-rangoli-left" aria-hidden="true"></div>
+      <div class="service-area-cta-rangoli service-area-cta-rangoli-right" aria-hidden="true"></div>
+      <div class="service-area-cta-content">
+        <h3 class="service-area-cta-title">Need Delivery to Your Location?</h3>
+        <p class="service-area-cta-text">Get in touch with us for delivery availability, bulk orders, and festive enquiries.</p>
+        <a href="https://mohiniraj.blendigitals.in/contact" class="service-area-cta-btn">Enquire Now <i class="bi bi-arrow-right"></i></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================
+     REVIEWS SECTION
+========================================= -->
+<section class="reviews-section" id="reviews" aria-labelledby="reviews-title">
+  <div class="reviews-motif" aria-hidden="true">
+    <span class="reviews-motif-ring"></span>
+    <span class="reviews-motif-flower"></span>
+  </div>
+
+  <div class="container">
+    <div class="reviews-heading text-center" data-aos="fade-up">
+      <div class="reviews-label"><i class="bi bi-flower1"></i><span>Reviews</span></div>
+      <h2 id="reviews-title" class="reviews-title">Loved by Homes <span>&amp; Event Decorators</span></h2>
+      <p class="reviews-desc">Real words from families and decorators who bring our stencils to life every festive season.</p>
+    </div>
+  </div>
+
+  <div class="reviews-viewport" data-aos="fade-up">
+    <div class="reviews-track">
+
+      <div class="reviews-group">
+        <article class="review-card">
+          <div class="review-card-top">
+            <span class="review-quote"><i class="bi bi-quote"></i></span>
+            <span class="review-stars" aria-label="5 out of 5 stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></span>
+          </div>
+          <p class="review-text">The Kolam set gave our Diwali entrance such clean, even lines. Even my kids could help — it felt special without the usual mess.</p>
+          <span class="review-divider"></span>
+          <div class="review-author">
+            <span class="review-avatar">PS</span>
+            <div class="review-author-info"><h4 class="review-name">Priya Sharma</h4><span class="review-role">Festival decorator · Nashik</span></div>
+            <span class="review-verified" title="Verified customer"><i class="bi bi-patch-check-fill"></i></span>
+          </div>
+        </article>
+
+        <article class="review-card">
+          <div class="review-card-top">
+            <span class="review-quote"><i class="bi bi-quote"></i></span>
+            <span class="review-stars" aria-label="5 out of 5 stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></span>
+          </div>
+          <p class="review-text">I ordered the Sanskar Bharti set for a community event. The finish looked professional and the stencils were still perfect after repeated use.</p>
+          <span class="review-divider"></span>
+          <div class="review-author">
+            <span class="review-avatar">AD</span>
+            <div class="review-author-info"><h4 class="review-name">Anjali Deshmukh</h4><span class="review-role">Homemaker · Pune</span></div>
+            <span class="review-verified" title="Verified customer"><i class="bi bi-patch-check-fill"></i></span>
+          </div>
+        </article>
+
+        <article class="review-card">
+          <div class="review-card-top">
+            <span class="review-quote"><i class="bi bi-quote"></i></span>
+            <span class="review-stars" aria-label="5 out of 5 stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></span>
+          </div>
+          <p class="review-text">Fast delivery to Pune and beautifully packed. My clients loved the crisp border patterns — it saved me hours of freehand work.</p>
+          <span class="review-divider"></span>
+          <div class="review-author">
+            <span class="review-avatar">MI</span>
+            <div class="review-author-info"><h4 class="review-name">Meera Iyer</h4><span class="review-role">Event decorator · Pune</span></div>
+            <span class="review-verified" title="Verified customer"><i class="bi bi-patch-check-fill"></i></span>
+          </div>
+        </article>
+
+        <article class="review-card">
+          <div class="review-card-top">
+            <span class="review-quote"><i class="bi bi-quote"></i></span>
+            <span class="review-stars" aria-label="5 out of 5 stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></span>
+          </div>
+          <p class="review-text">The Alpana set is sturdy and so easy to clean. We use it for temple functions every week and it still looks brand new.</p>
+          <span class="review-divider"></span>
+          <div class="review-author">
+            <span class="review-avatar">RP</span>
+            <div class="review-author-info"><h4 class="review-name">Rekha Patil</h4><span class="review-role">Temple committee · Nashik</span></div>
+            <span class="review-verified" title="Verified customer"><i class="bi bi-patch-check-fill"></i></span>
+          </div>
+        </article>
+
+        <article class="review-card">
+          <div class="review-card-top">
+            <span class="review-quote"><i class="bi bi-quote"></i></span>
+            <span class="review-stars" aria-label="5 out of 5 stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></span>
+          </div>
+          <p class="review-text">I teach craft classes and these stencils make every session smoother. The designs are traditional, neat, and loved by my students.</p>
+          <span class="review-divider"></span>
+          <div class="review-author">
+            <span class="review-avatar">SK</span>
+            <div class="review-author-info"><h4 class="review-name">Sneha Kulkarni</h4><span class="review-role">Craft teacher · Pune</span></div>
+            <span class="review-verified" title="Verified customer"><i class="bi bi-patch-check-fill"></i></span>
+          </div>
+        </article>
+
+        <article class="review-card">
+          <div class="review-card-top">
+            <span class="review-quote"><i class="bi bi-quote"></i></span>
+            <span class="review-stars" aria-label="5 out of 5 stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></span>
+          </div>
+          <p class="review-text">Ordered from Nashik and it arrived right on time for our housewarming. The quality is excellent and the packaging felt premium.</p>
+          <span class="review-divider"></span>
+          <div class="review-author">
+            <span class="review-avatar">KR</span>
+            <div class="review-author-info"><h4 class="review-name">Kavita Rane</h4><span class="review-role">Event planner · Nashik</span></div>
+            <span class="review-verified" title="Verified customer"><i class="bi bi-patch-check-fill"></i></span>
+          </div>
+        </article>
+      </div>
+
+      <div class="reviews-group" aria-hidden="true">
+        <article class="review-card">
+          <div class="review-card-top"><span class="review-quote"><i class="bi bi-quote"></i></span><span class="review-stars" aria-label="5 out of 5 stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></span></div>
+          <p class="review-text">The Kolam set gave our Diwali entrance such clean, even lines. Even my kids could help — it felt special without the usual mess.</p>
+          <span class="review-divider"></span>
+          <div class="review-author"><span class="review-avatar">PS</span><div class="review-author-info"><h4 class="review-name">Priya Sharma</h4><span class="review-role">Festival decorator · Nashik</span></div><span class="review-verified"><i class="bi bi-patch-check-fill"></i></span></div>
+        </article>
+        <article class="review-card">
+          <div class="review-card-top"><span class="review-quote"><i class="bi bi-quote"></i></span><span class="review-stars" aria-label="5 out of 5 stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></span></div>
+          <p class="review-text">I ordered the Sanskar Bharti set for a community event. The finish looked professional and the stencils were still perfect after repeated use.</p>
+          <span class="review-divider"></span>
+          <div class="review-author"><span class="review-avatar">AD</span><div class="review-author-info"><h4 class="review-name">Anjali Deshmukh</h4><span class="review-role">Homemaker · Pune</span></div><span class="review-verified"><i class="bi bi-patch-check-fill"></i></span></div>
+        </article>
+        <article class="review-card">
+          <div class="review-card-top"><span class="review-quote"><i class="bi bi-quote"></i></span><span class="review-stars" aria-label="5 out of 5 stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></span></div>
+          <p class="review-text">Fast delivery to Pune and beautifully packed. My clients loved the crisp border patterns — it saved me hours of freehand work.</p>
+          <span class="review-divider"></span>
+          <div class="review-author"><span class="review-avatar">MI</span><div class="review-author-info"><h4 class="review-name">Meera Iyer</h4><span class="review-role">Event decorator · Pune</span></div><span class="review-verified"><i class="bi bi-patch-check-fill"></i></span></div>
+        </article>
+        <article class="review-card">
+          <div class="review-card-top"><span class="review-quote"><i class="bi bi-quote"></i></span><span class="review-stars" aria-label="5 out of 5 stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></span></div>
+          <p class="review-text">The Alpana set is sturdy and so easy to clean. We use it for temple functions every week and it still looks brand new.</p>
+          <span class="review-divider"></span>
+          <div class="review-author"><span class="review-avatar">RP</span><div class="review-author-info"><h4 class="review-name">Rekha Patil</h4><span class="review-role">Temple committee · Nashik</span></div><span class="review-verified"><i class="bi bi-patch-check-fill"></i></span></div>
+        </article>
+        <article class="review-card">
+          <div class="review-card-top"><span class="review-quote"><i class="bi bi-quote"></i></span><span class="review-stars" aria-label="5 out of 5 stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></span></div>
+          <p class="review-text">I teach craft classes and these stencils make every session smoother. The designs are traditional, neat, and loved by my students.</p>
+          <span class="review-divider"></span>
+          <div class="review-author"><span class="review-avatar">SK</span><div class="review-author-info"><h4 class="review-name">Sneha Kulkarni</h4><span class="review-role">Craft teacher · Pune</span></div><span class="review-verified"><i class="bi bi-patch-check-fill"></i></span></div>
+        </article>
+        <article class="review-card">
+          <div class="review-card-top"><span class="review-quote"><i class="bi bi-quote"></i></span><span class="review-stars" aria-label="5 out of 5 stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></span></div>
+          <p class="review-text">Ordered from Nashik and it arrived right on time for our housewarming. The quality is excellent and the packaging felt premium.</p>
+          <span class="review-divider"></span>
+          <div class="review-author"><span class="review-avatar">KR</span><div class="review-author-info"><h4 class="review-name">Kavita Rane</h4><span class="review-role">Event planner · Nashik</span></div><span class="review-verified"><i class="bi bi-patch-check-fill"></i></span></div>
+        </article>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="reviews-dots reviews-dots-wide" aria-label="Review slides">
+    <button class="review-dot is-active" type="button" aria-label="Show reviews 1 to 3"></button>
+    <button class="review-dot" type="button" aria-label="Show reviews 4 to 6"></button>
+  </div>
+  <div class="reviews-dots reviews-dots-mobile" aria-label="Review slides">
+    <button class="review-dot is-active" type="button" aria-label="Show review 1"></button>
+    <button class="review-dot" type="button" aria-label="Show review 2"></button>
+    <button class="review-dot" type="button" aria-label="Show review 3"></button>
+    <button class="review-dot" type="button" aria-label="Show review 4"></button>
+    <button class="review-dot" type="button" aria-label="Show review 5"></button>
+    <button class="review-dot" type="button" aria-label="Show review 6"></button>
+  </div>
+
+  <div class="bs-brand-mark reviews-brand-mark" aria-hidden="true">
+    <span class="bs-brand-line"></span>
+    <span class="bs-brand-text">मोहिनीराज</span>
+    <span class="bs-brand-line"></span>
+  </div>
+</section>
+
+  <!-- Blog Section -->
+  <div id="blog-root"></div>
+
+  <!-- CTA Section -->
+  <div id="cta-root"></div>
+
+  <!-- Footer -->
+  <div id="footer-root"></div>
+
   <script type="module" src="/src/main.js"></script>
 
 </body>

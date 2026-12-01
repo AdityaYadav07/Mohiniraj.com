@@ -78,6 +78,7 @@
 /* Dropdown */
 
 .mohiniraj-dropdown {
+    font-family: 'Plus Jakarta Sans', sans-serif;
     border: 1px solid #f0e6df;
     border-radius: 8px;
     padding: 8px;
@@ -85,19 +86,57 @@
     margin-top: 10px !important;
 }
 
+.mohiniraj-navbar .nav-link.dropdown-toggle {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-weight: 600;
+}
+
 .mohiniraj-dropdown .dropdown-item {
     font-family: 'Plus Jakarta Sans', sans-serif;
     font-size: 12px;
-    font-weight: 500;
+    font-weight: 600;
     padding: 10px 14px;
     border-radius: 5px;
     color: #171717;
     transition: 0.3s ease;
 }
 
+.mohiniraj-dropdown .dropdown-item i {
+    font-family: 'bootstrap-icons', sans-serif;
+}
+
 .mohiniraj-dropdown .dropdown-item:hover {
     background: #fbf3e9;
     color: #3F1219;
+}
+
+/* Hover bridge so the menu stays open while the cursor moves into it */
+.mohiniraj-navbar .nav-item.dropdown .dropdown-menu::before {
+    content: "";
+    position: absolute;
+    top: -12px;
+    left: 0;
+    right: 0;
+    height: 12px;
+}
+
+.mohiniraj-navbar .nav-item.dropdown .dropdown-menu.show {
+    animation: navbar-dropdown-in 0.22s ease both;
+}
+
+.mohiniraj-navbar .nav-item.dropdown .dropdown-toggle[aria-expanded="true"]::after {
+    transform: rotate(180deg);
+}
+
+@keyframes navbar-dropdown-in {
+    from {
+        opacity: 0;
+        transform: translateY(-6px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
 }
 
 /* Right Actions */
@@ -162,7 +201,7 @@
     color: #ffffff;
     padding: 13px 17px;
     border-radius: 5px;
-    font-size: 12px;
+    font-size: 14px;
     font-weight: 600;
     text-decoration: none;
     white-space: nowrap;
@@ -211,7 +250,7 @@
 
     .whatsapp-enquiry-btn {
         padding: 11px 12px;
-        font-size: 11px;
+        font-size: 14px;
     }
 }
 
@@ -271,7 +310,7 @@
 
     .whatsapp-enquiry-btn {
         padding: 12px 17px;
-        font-size: 12px;
+        font-size: 14px;
     }
 }
 
@@ -298,7 +337,7 @@
 
     .whatsapp-enquiry-btn {
         padding: 11px 12px;
-        font-size: 11px;
+        font-size: 14px;
     }
 }
 

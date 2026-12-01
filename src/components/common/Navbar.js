@@ -1,4 +1,3 @@
-
 import logo from '../../assets/logo.webp';
 
 export function Navbar() {
@@ -41,6 +40,7 @@ export function Navbar() {
 
           <ul class="navbar-nav mx-auto">
 
+            <!-- Home -->
             <li class="nav-item">
               <a class="nav-link" href="/">
                 <i class="bi bi-house-door"></i>
@@ -48,6 +48,7 @@ export function Navbar() {
               </a>
             </li>
 
+            <!-- Shop Stencils -->
             <li class="nav-item">
               <a class="nav-link" href="/designs">
                 <i class="bi bi-grid"></i>
@@ -55,10 +56,11 @@ export function Navbar() {
               </a>
             </li>
 
+            <!-- About Us -->
             <li class="nav-item dropdown">
               <a
                 class="nav-link dropdown-toggle"
-                href="/about.html"
+                href="/#about"
                 role="button"
                 data-bs-toggle="dropdown"
                 aria-expanded="false"
@@ -69,19 +71,20 @@ export function Navbar() {
 
               <ul class="dropdown-menu mohiniraj-dropdown">
                 <li>
-                  <a class="dropdown-item" href="/about.html">
-                    <i class="bi bi-book"></i> Our Story
+                  <a class="dropdown-item" href="/our-history.html">
+                    <i class="bi bi-clock-history"></i> Our History
                   </a>
                 </li>
+
                 <li>
-                  <a class="dropdown-item" href="/about.html#why-us">
+                  <a class="dropdown-item" href="/why-mohiniraj.html">
                     <i class="bi bi-star"></i> Why Mohiniraj
                   </a>
                 </li>
-                
               </ul>
             </li>
 
+            <!-- Blog -->
             <li class="nav-item">
               <a class="nav-link" href="/blog.html">
                 <i class="bi bi-journal-text"></i>
@@ -89,8 +92,9 @@ export function Navbar() {
               </a>
             </li>
 
+            <!-- Contact Us -->
             <li class="nav-item">
-              <a class="nav-link" href="/#contact">
+              <a class="nav-link" href="/contact.html">
                 <i class="bi bi-telephone"></i>
                 <span>Contact Us</span>
               </a>
@@ -135,4 +139,44 @@ export function Navbar() {
       </div>
     </nav>
   `;
+}
+
+export function initNavbar() {
+  if (!window.matchMedia('(min-width: 992px)').matches) return;
+
+  document
+    .querySelectorAll('.mohiniraj-navbar .nav-item.dropdown')
+    .forEach((item) => {
+      const trigger = item.querySelector('.dropdown-toggle');
+      const menu = item.querySelector('.dropdown-menu');
+
+      if (!trigger || !menu) return;
+
+      let closeTimer;
+
+      const open = () => {
+        window.clearTimeout(closeTimer);
+        menu.classList.add('show');
+        trigger.setAttribute('aria-expanded', 'true');
+      };
+
+      const close = () => {
+        window.clearTimeout(closeTimer);
+
+        closeTimer = window.setTimeout(() => {
+          menu.classList.remove('show');
+          trigger.setAttribute('aria-expanded', 'false');
+        }, 140);
+      };
+
+      item.addEventListener('mouseenter', open);
+      item.addEventListener('mouseleave', close);
+
+      // Keyboard users get the same behaviour on focus
+      item.addEventListener('focusin', open);
+
+      item.addEventListener('focusout', (event) => {
+        if (!item.contains(event.relatedTarget)) close();
+      });
+    });
 }

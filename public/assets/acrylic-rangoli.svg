@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Acrylic readymade rangoli">
+  <defs>
+    <linearGradient id="acrylic" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fffdf6" stop-opacity=".96"/>
+      <stop offset="50%" stop-color="#fff2d9" stop-opacity=".9"/>
+      <stop offset="100%" stop-color="#f4dfb8" stop-opacity=".95"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f6c760"/>
+      <stop offset="100%" stop-color="#c98b1d"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#3F1219" flood-opacity=".14"/>
+    </filter>
+  </defs>
+  <g filter="url(#shadow)">
+    <rect x="62" y="62" width="276" height="276" rx="44" fill="url(#acrylic)" stroke="#f4b53c" stroke-opacity=".55" stroke-width="2"/>
+    <rect x="76" y="76" width="248" height="248" rx="34" fill="none" stroke="#ffffff" stroke-opacity=".85" stroke-width="3"/>
+  </g>
+  <g fill="url(#gold)" opacity=".9">
+    <path d="M200 112c30 24 44 52 44 78 0 34-20 58-44 74-24-16-44-40-44-74 0-26 14-54 44-78z"/>
+    <path d="M112 200c24-30 52-44 78-44 34 0 58 20 74 44-16 24-40 44-74 44-26 0-54-14-78-44z" opacity=".72"/>
+  </g>
+  <g fill="none" stroke="#3F1219" stroke-opacity=".22" stroke-width="2">
+    <circle cx="200" cy="200" r="104"/>
+    <circle cx="200" cy="200" r="122" stroke-dasharray="4 8"/>
+  </g>
+  <g fill="#3F1219" opacity=".55">
+    <circle cx="200" cy="92" r="6"/><circle cx="200" cy="308" r="6"/>
+    <circle cx="92" cy="200" r="6"/><circle cx="308" cy="200" r="6"/>
+    <circle cx="124" cy="124" r="5"/><circle cx="276" cy="124" r="5"/>
+    <circle cx="124" cy="276" r="5"/><circle cx="276" cy="276" r="5"/>
+  </g>
+  <circle cx="200" cy="200" r="20" fill="#ffffff" opacity=".9"/>
+  <circle cx="200" cy="200" r="10" fill="url(#gold)"/>
+  <path d="M92 128c18-36 46-54 78-58" fill="none" stroke="#ffffff" stroke-opacity=".9" stroke-width="9" stroke-linecap="round"/>
+</svg>

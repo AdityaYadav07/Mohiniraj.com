@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Festive rangoli combo set">
+  <defs>
+    <linearGradient id="maroon" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#5c1a27"/>
+      <stop offset="55%" stop-color="#3F1219"/>
+      <stop offset="100%" stop-color="#2a0d12"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f9d382"/>
+      <stop offset="100%" stop-color="#d39424"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#3F1219" flood-opacity=".24"/>
+    </filter>
+  </defs>
+  <g filter="url(#shadow)">
+    <circle cx="200" cy="206" r="138" fill="url(#maroon)" stroke="url(#gold)" stroke-width="3"/>
+    <circle cx="200" cy="206" r="118" fill="none" stroke="url(#gold)" stroke-opacity=".65" stroke-width="2" stroke-dasharray="6 7"/>
+  </g>
+  <g fill="url(#gold)" opacity=".95">
+    <ellipse cx="200" cy="146" rx="18" ry="42"/>
+    <ellipse cx="200" cy="146" rx="18" ry="42" transform="rotate(60 200 206)"/>
+    <ellipse cx="200" cy="146" rx="18" ry="42" transform="rotate(120 200 206)"/>
+    <ellipse cx="200" cy="146" rx="18" ry="42" transform="rotate(180 200 206)"/>
+    <ellipse cx="200" cy="146" rx="18" ry="42" transform="rotate(240 200 206)"/>
+    <ellipse cx="200" cy="146" rx="18" ry="42" transform="rotate(300 200 206)"/>
+  </g>
+  <circle cx="200" cy="206" r="30" fill="#fff8ee"/>
+  <circle cx="200" cy="206" r="16" fill="url(#gold)"/>
+  <g fill="#fff8ee" opacity=".85">
+    <circle cx="200" cy="106" r="5"/><circle cx="200" cy="306" r="5"/>
+    <circle cx="124" cy="156" r="5"/><circle cx="276" cy="256" r="5"/>
+    <circle cx="276" cy="156" r="5"/><circle cx="124" cy="256" r="5"/>
+  </g>
+  <path d="M108 138c24-38 56-54 90-58" fill="none" stroke="#fff8ee" stroke-opacity=".35" stroke-width="8" stroke-linecap="round"/>
+</svg>

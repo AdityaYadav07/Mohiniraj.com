@@ -1,0 +1,247 @@
+/* =====================================
+   FLOATING QUICK ACTIONS
+   WhatsApp · Call · Back to top
+   ===================================== */
+
+.mohiniraj-fab {
+    position: fixed;
+    right: 22px;
+    bottom: 24px;
+    z-index: 1050;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 14px;
+    font-family: "Segoe UI", "Inter", system-ui, -apple-system,
+        "Helvetica Neue", Arial, sans-serif;
+    pointer-events: none;
+}
+
+.mohiniraj-fab-group {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 14px;
+}
+
+.fab-btn {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 54px;
+    height: 54px;
+    border: 1px solid rgba(244, 181, 60, 0.42);
+    border-radius: 50%;
+    background: #3F1219;
+    color: #f4b53c;
+    font-size: 22px;
+    line-height: 1;
+    text-decoration: none;
+    cursor: pointer;
+    pointer-events: auto;
+    box-shadow: 0 10px 26px rgba(36, 16, 20, 0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease,
+        background 0.3s ease, color 0.3s ease, opacity 0.3s ease,
+        visibility 0.3s ease;
+}
+
+.fab-btn i {
+    position: relative;
+    z-index: 2;
+}
+
+/* WhatsApp */
+.fab-whatsapp {
+    background: #25d366;
+    border-color: #1fb457;
+    color: #ffffff;
+    box-shadow: 0 10px 26px rgba(37, 211, 102, 0.32);
+}
+
+/* Call — brand maroon + gold */
+.fab-call {
+    background: #3F1219;
+    border-color: rgba(244, 181, 60, 0.55);
+    color: #f4b53c;
+    box-shadow: 0 10px 26px rgba(36, 16, 20, 0.32);
+}
+
+/* Back to top */
+.fab-top {
+    background: #f4b53c;
+    border-color: #f4b53c;
+    color: #3F1219;
+    box-shadow: 0 10px 26px rgba(244, 181, 60, 0.32);
+}
+
+/* Circular pulse rings — only on the call + WhatsApp icons */
+.fab-whatsapp::before,
+.fab-whatsapp::after,
+.fab-call::before,
+.fab-call::after {
+    content: "";
+    position: absolute;
+    inset: -1px;
+    border-radius: 50%;
+    pointer-events: none;
+    animation: fab-pulse 2.8s cubic-bezier(0.22, 0.61, 0.36, 1) infinite;
+}
+
+.fab-whatsapp::before,
+.fab-whatsapp::after {
+    border: 2px solid rgba(37, 211, 102, 0.6);
+}
+
+.fab-call::before,
+.fab-call::after {
+    border: 2px solid rgba(244, 181, 60, 0.7);
+}
+
+.fab-whatsapp::after,
+.fab-call::after {
+    animation-delay: 1.4s;
+}
+
+@keyframes fab-pulse {
+    0% {
+        transform: scale(1);
+        opacity: 0.8;
+    }
+    70%,
+    100% {
+        transform: scale(1.6);
+        opacity: 0;
+    }
+}
+
+/* Hover / focus feedback */
+.fab-whatsapp:hover,
+.fab-whatsapp:focus-visible {
+    background: #1fb457;
+    transform: translateY(-3px) scale(1.04);
+    box-shadow: 0 14px 30px rgba(37, 211, 102, 0.42);
+}
+
+.fab-call:hover,
+.fab-call:focus-visible {
+    background: #f4b53c;
+    color: #3F1219;
+    transform: translateY(-3px) scale(1.04);
+    box-shadow: 0 14px 30px rgba(244, 181, 60, 0.4);
+}
+
+.fab-top:hover,
+.fab-top:focus-visible {
+    background: #ffffff;
+    border-color: #ffffff;
+    color: #3F1219;
+    transform: translateY(-3px) scale(1.04);
+}
+
+.fab-btn:focus-visible {
+    outline: 3px solid rgba(244, 181, 60, 0.55);
+    outline-offset: 3px;
+}
+
+/* Back to top — hidden until the user scrolls */
+.fab-top {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transform: translateY(14px) scale(0.85);
+}
+
+.fab-top.is-visible {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transform: translateY(0) scale(1);
+}
+
+.fab-top.is-visible:hover,
+.fab-top.is-visible:focus-visible {
+    transform: translateY(-3px) scale(1.04);
+}
+
+/* Tooltip label (desktop) */
+.fab-label {
+    position: absolute;
+    top: 50%;
+    right: calc(100% + 12px);
+    padding: 7px 11px;
+    border: 1px solid rgba(244, 181, 60, 0.28);
+    border-radius: 8px;
+    background: #241014;
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1;
+    white-space: nowrap;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transform: translateY(-50%) translateX(6px);
+    box-shadow: 0 10px 24px rgba(36, 16, 20, 0.3);
+    transition: opacity 0.25s ease, transform 0.25s ease,
+        visibility 0.25s ease;
+}
+
+.fab-label::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 100%;
+    width: 0;
+    height: 0;
+    border-top: 5px solid transparent;
+    border-bottom: 5px solid transparent;
+    border-left: 6px solid #241014;
+    transform: translateY(-50%);
+}
+
+.fab-btn:hover .fab-label,
+.fab-btn:focus-visible .fab-label {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(-50%) translateX(0);
+}
+
+/* ---------- Responsive ---------- */
+
+@media (max-width: 767.98px) {
+    .mohiniraj-fab {
+        right: 14px;
+        bottom: calc(16px + env(safe-area-inset-bottom, 0px));
+        gap: 12px;
+    }
+
+    .mohiniraj-fab-group {
+        gap: 12px;
+    }
+
+    .fab-btn {
+        width: 50px;
+        height: 50px;
+        font-size: 20px;
+    }
+
+    .fab-label {
+        display: none;
+    }
+}
+
+/* ---------- Reduced motion ---------- */
+
+@media (prefers-reduced-motion: reduce) {
+    .fab-whatsapp::before,
+    .fab-whatsapp::after,
+    .fab-call::before,
+    .fab-call::after {
+        animation: none;
+    }
+
+    .fab-btn {
+        transition: none;
+    }
+}
