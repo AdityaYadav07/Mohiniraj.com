@@ -1,11 +1,10 @@
-
 export function Contact() {
   return `
     <section class="contact-page">
 
       <!-- HERO SECTION -->
       <div class="contact-hero">
-        <div class="contact-container">
+        <div class="contact-container" data-aos="fade-up">
 
           <span class="contact-eyebrow">
             <i class="bi bi-chat-square-text"></i>
@@ -23,14 +22,17 @@ export function Contact() {
         </div>
       </div>
 
-
       <!-- MAIN CONTACT SECTION -->
       <div class="contact-container contact-main">
 
         <div class="contact-grid">
 
           <!-- LEFT: ENQUIRY FORM -->
-          <div class="contact-form-card">
+          <div
+            class="contact-form-card"
+            data-aos="fade-right"
+            data-aos-delay="100"
+          >
 
             <div class="contact-card-heading">
 
@@ -44,7 +46,6 @@ export function Contact() {
               </div>
 
             </div>
-
 
             <form id="contactEnquiryForm">
 
@@ -64,7 +65,6 @@ export function Contact() {
                     required
                   >
                 </div>
-
 
                 <!-- PHONE -->
                 <div class="contact-field">
@@ -88,7 +88,6 @@ export function Contact() {
                   </div>
                 </div>
 
-
                 <!-- EMAIL -->
                 <div class="contact-field">
                   <label for="contactEmail">
@@ -103,7 +102,6 @@ export function Contact() {
                   >
                 </div>
 
-
                 <!-- CITY -->
                 <div class="contact-field">
                   <label for="contactCity">City</label>
@@ -117,7 +115,6 @@ export function Contact() {
                   >
                 </div>
 
-
                 <!-- INTERESTED DESIGN -->
                 <div class="contact-field">
                   <label for="contactDesign">Interested design</label>
@@ -129,21 +126,10 @@ export function Contact() {
                     </option>
 
                     <optgroup label="Design Categories">
-                      <option value="Sanskar Bharti">
-                        Sanskar Bharti
-                      </option>
-
-                      <option value="South Indian Kolam">
-                        South Indian Kolam
-                      </option>
-
-                      <option value="Padmaja">
-                        Padmaja
-                      </option>
-
-                      <option value="Symbolic Patterns">
-                        Symbolic Patterns
-                      </option>
+                      <option value="Sanskar Bharti">Sanskar Bharti</option>
+                      <option value="South Indian Kolam">South Indian Kolam</option>
+                      <option value="Padmaja">Padmaja</option>
+                      <option value="Symbolic Patterns">Symbolic Patterns</option>
                     </optgroup>
 
                     <optgroup label="Popular Stencils">
@@ -152,26 +138,14 @@ export function Contact() {
                     </optgroup>
 
                     <optgroup label="Other Enquiries">
-                      <option value="Multiple Designs">
-                        Multiple Designs
-                      </option>
-
-                      <option value="Custom Design">
-                        Custom Design
-                      </option>
-
-                      <option value="Bulk Order">
-                        Bulk Order
-                      </option>
-
-                      <option value="Other Enquiry">
-                        Other Enquiry
-                      </option>
+                      <option value="Multiple Designs">Multiple Designs</option>
+                      <option value="Custom Design">Custom Design</option>
+                      <option value="Bulk Order">Bulk Order</option>
+                      <option value="Other Enquiry">Other Enquiry</option>
                     </optgroup>
 
                   </select>
                 </div>
-
 
                 <!-- QUANTITY -->
                 <div class="contact-field">
@@ -185,7 +159,6 @@ export function Contact() {
                     min="1"
                   >
                 </div>
-
 
                 <!-- MESSAGE -->
                 <div class="contact-field contact-field-full">
@@ -204,16 +177,11 @@ export function Contact() {
 
               </div>
 
-
               <!-- SUBMIT -->
               <button type="submit" class="contact-submit-btn">
-
                 <span>Send Message</span>
-
                 <i class="bi bi-arrow-right"></i>
-
               </button>
-
 
               <p class="contact-form-note">
                 <i class="bi bi-shield-check"></i>
@@ -224,10 +192,12 @@ export function Contact() {
 
           </div>
 
-
           <!-- RIGHT: CONTACT DETAILS -->
-          <div class="contact-info-column">
-
+          <div
+            class="contact-info-column"
+            data-aos="fade-left"
+            data-aos-delay="200"
+          >
 
             <!-- DIRECT CONTACT -->
             <div class="contact-info-card">
@@ -238,12 +208,8 @@ export function Contact() {
 
               <h2>We're here to help</h2>
 
-
               <!-- PHONE -->
-              <a
-                href="tel:+918530444266"
-                class="contact-info-item"
-              >
+              <a href="tel:+918530444266" class="contact-info-item">
 
                 <span class="contact-info-icon">
                   <i class="bi bi-telephone"></i>
@@ -257,7 +223,6 @@ export function Contact() {
                 <i class="bi bi-arrow-up-right contact-info-arrow"></i>
 
               </a>
-
 
               <!-- EMAIL -->
               <a
@@ -278,7 +243,6 @@ export function Contact() {
 
               </a>
 
-
               <!-- ADDRESS -->
               <div class="contact-info-item contact-address-item">
 
@@ -298,19 +262,15 @@ export function Contact() {
 
               </div>
 
-
               <!-- DELIVERY -->
               <div class="contact-delivery-note">
-
                 <i class="bi bi-truck"></i>
 
                 <p>
                   Direct delivery in Nashik & Pune |
                   Shipping available across India.
                 </p>
-
               </div>
-
 
               <!-- WHATSAPP -->
               <a
@@ -321,28 +281,25 @@ export function Contact() {
               >
 
                 <i class="bi bi-whatsapp"></i>
-
                 <span>Enquire on WhatsApp</span>
-
                 <i class="bi bi-arrow-up-right"></i>
 
               </a>
 
             </div>
 
-
             <!-- SOCIAL CARD -->
-            <div class="contact-social-card">
+            <div
+              class="contact-social-card"
+              data-aos="fade-up"
+              data-aos-delay="150"
+            >
 
-              <div class="contact-social-icon">
-                <i class="bi bi-instagram"></i>
-              </div>
+              
 
               <div class="contact-social-content">
 
-                <span class="contact-small-label">
-                  FOLLOW US
-                </span>
+                <span class="contact-small-label">FOLLOW US</span>
 
                 <h3>Stay inspired</h3>
 
@@ -351,26 +308,42 @@ export function Contact() {
                   behind-the-scenes work.
                 </p>
 
-                <a
-                  href="https://www.instagram.com/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  Follow us
-                  <i class="bi bi-arrow-up-right"></i>
-                </a>
+                <!-- INSTAGRAM + FACEBOOK IN ONE CONTAINER -->
+                <div class="contact-social-links">
+
+                  <a
+                    href="https://www.instagram.com/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Follow us on Instagram"
+                  >
+                    <i class="bi bi-instagram"></i>
+                    Instagram
+                    <i class="bi bi-arrow-up-right"></i>
+                  </a>
+
+                  <a
+                    href="https://www.facebook.com/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Follow us on Facebook"
+                  >
+                    <i class="bi bi-facebook"></i>
+                    Facebook
+                    <i class="bi bi-arrow-up-right"></i>
+                  </a>
+
+                </div>
 
               </div>
-
             </div>
 
           </div>
 
         </div>
 
-
         <!-- MAP SECTION -->
-        <div class="contact-map-section">
+        <div class="contact-map-section" data-aos="fade-up">
 
           <div class="contact-map-heading">
 
@@ -391,8 +364,11 @@ export function Contact() {
 
           </div>
 
-
-          <div class="contact-map-frame">
+          <div
+            class="contact-map-frame"
+            data-aos="zoom-in"
+            data-aos-delay="100"
+          >
 
             <iframe
               src="https://maps.google.com/maps?q=Ambad%20Uttam%20Nagar%20Road%2C%20Nashik%2C%20Maharashtra%20422010&t=&z=14&ie=UTF8&iwloc=&output=embed"
@@ -419,6 +395,11 @@ export function Contact() {
 
 export function initContact() {
 
+  // REFRESH AOS AFTER PAGE RENDER
+  if (window.AOS) {
+    window.AOS.refresh();
+  }
+
   const form = document.getElementById("contactEnquiryForm");
 
   if (!form || form.dataset.initialized === "true") return;
@@ -431,31 +412,19 @@ export function initContact() {
 
     if (!form.reportValidity()) return;
 
-
     const name = document.getElementById("contactName").value.trim();
-
     const phone = document.getElementById("contactPhone").value.trim();
-
     const email = document.getElementById("contactEmail").value.trim();
-
     const city = document.getElementById("contactCity").value.trim();
-
     const design = document.getElementById("contactDesign").value;
-
     const quantity = document.getElementById("contactQuantity").value;
-
     const message = document.getElementById("contactMessage").value.trim();
-
 
     // PHONE VALIDATION
     if (!/^[6-9][0-9]{9}$/.test(phone)) {
-
       alert("Please enter a valid 10-digit Indian mobile number.");
-
       return;
-
     }
-
 
     // WHATSAPP MESSAGE
     const whatsappMessage = `
@@ -476,17 +445,12 @@ ${message}
 Thank you.
     `.trim();
 
-
     // OPEN WHATSAPP
     const whatsappURL =
       "https://wa.me/918530444266?text=" +
       encodeURIComponent(whatsappMessage);
 
-    window.open(
-      whatsappURL,
-      "_blank",
-      "noopener,noreferrer"
-    );
+    window.open(whatsappURL, "_blank", "noopener,noreferrer");
 
   });
 

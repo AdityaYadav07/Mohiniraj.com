@@ -147,7 +147,7 @@ export function WhyMohinirajPage() {
                   Explore Stencils
                   <i class="bi bi-arrow-right" aria-hidden="true"></i>
                 </a>
-                <a href="/#contact" class="wm-btn wm-btn-outline">
+                <a href="/contact.html" class="wm-btn wm-btn-outline">
                   Talk to Our Studio
                   <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
                 </a>

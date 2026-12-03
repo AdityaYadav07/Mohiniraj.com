@@ -1,20 +1,26 @@
 
 @import url('https://fonts.googleapis.com/css2?family=Amita:wght@400;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
 
-/* Main Navbar */
+/* =========================================
+   MAIN NAVBAR
+========================================= */
 
 .mohiniraj-navbar {
+    width: 100%;
     background: #ffffff;
     padding: 15px 0;
     font-family: 'Plus Jakarta Sans', sans-serif;
     border-bottom: 1px solid #f1ece8;
-    position: sticky;
-    top: 0;
+    position: fixed;
+    top: var(--trending-header-height, 45px);
+    left: 0;
+    right: 0;
     z-index: 1020;
-    width: 100%;
 }
 
-/* Brand */
+/* =========================================
+   BRAND
+========================================= */
 
 .mohiniraj-brand {
     display: flex;
@@ -33,9 +39,10 @@
 }
 
 .brand-divider {
-    height: 38px;
     width: 1px;
+    height: 38px;
     background: #d9c8c2;
+    flex-shrink: 0;
 }
 
 .brand-title {
@@ -47,7 +54,9 @@
     line-height: 1.5;
 }
 
-/* Navigation Links */
+/* =========================================
+   NAVIGATION LINKS
+========================================= */
 
 .mohiniraj-navbar .navbar-nav {
     align-items: center;
@@ -55,15 +64,15 @@
 }
 
 .mohiniraj-navbar .nav-link {
-    color: #171717;
-    font-size: 16px;
-    font-weight: 600;
-    padding: 12px 10px !important;
     display: flex;
     align-items: center;
     gap: 7px;
-    transition: color 0.3s ease;
+    padding: 12px 10px !important;
+    color: #171717;
+    font-size: 16px;
+    font-weight: 600;
     white-space: nowrap;
+    transition: color 0.3s ease;
 }
 
 .mohiniraj-navbar .nav-link:hover,
@@ -75,34 +84,33 @@
     font-size: 15px;
 }
 
-/* Dropdown */
+/* =========================================
+   DROPDOWN
+========================================= */
 
 .mohiniraj-dropdown {
+    min-width: 190px;
+    padding: 8px;
+    margin-top: 10px !important;
     font-family: 'Plus Jakarta Sans', sans-serif;
+    background: #ffffff;
     border: 1px solid #f0e6df;
     border-radius: 8px;
-    padding: 8px;
     box-shadow: 0 10px 30px rgba(63, 18, 25, 0.09);
-    margin-top: 10px !important;
-}
-
-.mohiniraj-navbar .nav-link.dropdown-toggle {
-    font-family: 'Plus Jakarta Sans', sans-serif;
-    font-weight: 600;
 }
 
 .mohiniraj-dropdown .dropdown-item {
-    font-family: 'Plus Jakarta Sans', sans-serif;
-    font-size: 12px;
-    font-weight: 600;
     padding: 10px 14px;
-    border-radius: 5px;
     color: #171717;
-    transition: 0.3s ease;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: 5px;
+    transition: all 0.3s ease;
 }
 
 .mohiniraj-dropdown .dropdown-item i {
-    font-family: 'bootstrap-icons', sans-serif;
+    margin-right: 5px;
 }
 
 .mohiniraj-dropdown .dropdown-item:hover {
@@ -110,7 +118,12 @@
     color: #3F1219;
 }
 
-/* Hover bridge so the menu stays open while the cursor moves into it */
+/* Dropdown Hover Bridge */
+
+.mohiniraj-navbar .nav-item.dropdown .dropdown-menu {
+    position: absolute;
+}
+
 .mohiniraj-navbar .nav-item.dropdown .dropdown-menu::before {
     content: "";
     position: absolute;
@@ -124,7 +137,8 @@
     animation: navbar-dropdown-in 0.22s ease both;
 }
 
-.mohiniraj-navbar .nav-item.dropdown .dropdown-toggle[aria-expanded="true"]::after {
+.mohiniraj-navbar .nav-item.dropdown
+.dropdown-toggle[aria-expanded="true"]::after {
     transform: rotate(180deg);
 }
 
@@ -133,13 +147,16 @@
         opacity: 0;
         transform: translateY(-6px);
     }
+
     to {
         opacity: 1;
         transform: translateY(0);
     }
 }
 
-/* Right Actions */
+/* =========================================
+   DESKTOP ACTIONS
+========================================= */
 
 .navbar-actions {
     display: flex;
@@ -148,31 +165,100 @@
     flex-shrink: 0;
 }
 
-/* Cart */
+.desktop-navbar-actions {
+    display: flex;
+}
 
+/* =========================================
+   WISHLIST & CART
+========================================= */
+
+.navbar-wishlist,
 .navbar-cart {
     width: 43px;
     height: 43px;
-    border: 1px solid #e7ddd8;
-    border-radius: 50%;
     display: flex;
     align-items: center;
     justify-content: center;
     position: relative;
+    flex-shrink: 0;
     color: #3F1219;
     text-decoration: none;
+    border: 1px solid #e7ddd8;
+    border-radius: 50%;
     transition: all 0.3s ease;
 }
 
+.navbar-wishlist i,
 .navbar-cart i {
-    font-size: 18px;
+    font-size: 19px;
+    transition: transform 0.3s ease;
 }
 
+.navbar-wishlist:hover,
 .navbar-cart:hover {
     border-color: #f4b53c;
     background: #f4b53c;
     color: #3F1219;
 }
+
+.navbar-wishlist:hover i,
+.navbar-cart:hover i {
+    transform: scale(1.12);
+}
+
+/* Wishlist Active */
+
+.navbar-wishlist.active {
+    background: #3F1219;
+    border-color: #3F1219;
+    color: #ffffff;
+}
+
+/* =========================================
+   WISHLIST COUNT BADGE
+========================================= */
+
+.navbar-wishlist-count {
+    position: absolute;
+    top: -6px;
+    right: -6px;
+    min-width: 19px;
+    height: 19px;
+    padding: 0 5px;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid #ffffff;
+    border-radius: 50px;
+    background: #f4b53c;
+    color: #3F1219;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 9px;
+    font-weight: 800;
+    line-height: 1;
+    z-index: 2;
+    box-shadow: 0 2px 6px rgba(63, 18, 25, 0.15);
+}
+
+.navbar-wishlist-count.has-items {
+    display: flex;
+    animation: wishlist-badge-in 0.25s ease both;
+}
+
+@keyframes wishlist-badge-in {
+    from {
+        opacity: 0;
+        transform: scale(0.5);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* Cart Count */
 
 .navbar-cart-count {
     position: absolute;
@@ -181,25 +267,28 @@
     min-width: 17px;
     height: 17px;
     padding: 0 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
     border-radius: 50px;
     background: #3F1219;
     color: #ffffff;
     font-size: 9px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
+    font-weight: 700;
 }
 
-/* WhatsApp Button */
+/* =========================================
+   WHATSAPP BUTTON
+========================================= */
 
 .whatsapp-enquiry-btn {
     display: inline-flex;
     align-items: center;
     justify-content: center;
     gap: 9px;
+    padding: 13px 17px;
     background: #3F1219;
     color: #ffffff;
-    padding: 13px 17px;
     border-radius: 5px;
     font-size: 14px;
     font-weight: 600;
@@ -217,49 +306,31 @@
     color: #3F1219;
 }
 
-/* Tablet Responsive */
+/* =========================================
+   MOBILE ACTIONS - HIDDEN ON DESKTOP
+========================================= */
 
-@media (max-width: 1199px) {
+.mobile-navbar-actions,
+.mobile-whatsapp {
+    display: none;
+}
+
+/* =========================================
+   TABLET & MOBILE
+   Navbar collapses below 1200px
+========================================= */
+
+@media (max-width: 1199.98px) {
+
+    .mohiniraj-navbar {
+        padding: 12px 0;
+    }
+
+    /* Brand */
 
     .mohiniraj-brand {
         gap: 8px;
         margin-right: 10px;
-    }
-
-    .brand-logo {
-        width: 40px;
-        height: 40px;
-    }
-
-    .brand-title {
-        font-size: 21px;
-    }
-
-    .mohiniraj-navbar .navbar-nav {
-        gap: 2px;
-    }
-
-    .mohiniraj-navbar .nav-link {
-        font-size: 12px;
-        padding: 10px 7px !important;
-    }
-
-    .navbar-actions {
-        gap: 8px;
-    }
-
-    .whatsapp-enquiry-btn {
-        padding: 11px 12px;
-        font-size: 14px;
-    }
-}
-
-/* Mobile & Tablet Menu */
-
-@media (max-width: 991px) {
-
-    .mohiniraj-navbar {
-        padding: 12px 0;
     }
 
     .brand-logo {
@@ -268,104 +339,76 @@
     }
 
     .brand-title {
-        font-size: 24px;
+        font-size: 23px;
     }
 
-    .navbar-toggler {
-        border: 1px solid #e7ddd8;
-        padding: 7px 10px;
-        box-shadow: none !important;
+    /* Mobile Actions */
+
+    .mobile-navbar-actions {
+        display: flex;
+        align-items: center;
+        justify-content: flex-end;
+        gap: 10px;
+        margin-left: auto;
     }
 
-    .navbar-toggler:focus {
-        box-shadow: none;
+    .mobile-navbar-actions .navbar-wishlist,
+    .mobile-navbar-actions .navbar-cart {
+        width: 40px;
+        height: 40px;
     }
+
+    .mobile-navbar-actions .navbar-wishlist i,
+    .mobile-navbar-actions .navbar-cart i {
+        font-size: 18px;
+    }
+
+    .mobile-navbar-actions .navbar-wishlist-count {
+        top: -5px;
+        right: -5px;
+    }
+
+    /* Hide Desktop Actions */
+
+    .desktop-navbar-actions {
+        display: none !important;
+    }
+
+    /* Collapsed Menu */
 
     .mohiniraj-navbar .navbar-collapse {
-        padding-top: 18px;
+        width: 100%;
+        flex-basis: 100%;
+        padding-top: 15px;
     }
 
     .mohiniraj-navbar .navbar-nav {
         align-items: stretch;
         gap: 2px;
+        width: 100%;
     }
 
     .mohiniraj-navbar .nav-link {
         padding: 12px 5px !important;
+        font-size: 14px;
         border-bottom: 1px solid #f4eeea;
-        font-size: 13px;
     }
+
+    /* Dropdown */
 
     .mohiniraj-dropdown {
+        min-width: auto;
+        padding: 5px 0 5px 15px;
+        margin-top: 0 !important;
         border: none;
         box-shadow: none;
-        padding-left: 15px;
-        margin-top: 0 !important;
     }
 
-    .navbar-actions {
-        padding-top: 17px;
-        justify-content: flex-start;
+    .mohiniraj-dropdown .dropdown-item {
+        padding: 10px 12px;
     }
 
-    .whatsapp-enquiry-btn {
-        padding: 12px 17px;
-        font-size: 14px;
-    }
-}
-
-/* Small Mobile */
-
-@media (max-width: 380px) {
-
-    .brand-logo {
-        width: 36px;
-        height: 36px;
-    }
-
-    .brand-title {
-        font-size: 21px;
-    }
-
-    .brand-divider {
-        height: 30px;
-    }
-
-    .navbar-actions {
-        gap: 10px;
-    }
-
-    .whatsapp-enquiry-btn {
-        padding: 11px 12px;
-        font-size: 14px;
-    }
-}
-
-
-
-/* Mobile Actions - Hidden on Desktop */
-
-.mobile-navbar-actions {
-    display: none;
-    align-items: center;
-    gap: 12px;
-}
-
-.mobile-whatsapp {
-    display: none;
-}
-
-/* Mobile & Tablet */
-
-@media (max-width: 991px) {
-
-    .mobile-navbar-actions {
-        display: flex;
-    }
-
-    .desktop-navbar-actions {
-        display: none;
-    }
+    /* Mobile WhatsApp */
 
     .mobile-whatsapp {
         display: block;
@@ -373,14 +416,133 @@
         padding-bottom: 10px;
     }
 
-    .mobile-navbar-actions .navbar-cart {
-        width: 40px;
-        height: 40px;
+    .mobile-whatsapp .whatsapp-enquiry-btn {
+        width: fit-content;
     }
 
-    .mobile-navbar-actions .navbar-toggler {
+    /* Toggler */
+
+    .mohiniraj-navbar .navbar-toggler {
         display: flex;
         align-items: center;
         justify-content: center;
+        padding: 7px 10px;
+        margin-left: 2px;
+        border: 1px solid #e7ddd8;
+        border-radius: 6px;
+        box-shadow: none !important;
+    }
+
+    .mohiniraj-navbar .navbar-toggler:focus {
+        outline: none;
+        box-shadow: none !important;
+    }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 576px) {
+
+    .mohiniraj-navbar .container {
+        padding-left: 14px;
+        padding-right: 14px;
+    }
+
+    .mohiniraj-brand {
+        gap: 7px;
+    }
+
+    .brand-logo {
+        width: 39px;
+        height: 39px;
+    }
+
+    .brand-divider {
+        height: 30px;
+    }
+
+    .brand-title {
+        font-size: 21px;
+    }
+
+    .mobile-navbar-actions {
+        gap: 8px;
+    }
+
+    .mobile-navbar-actions .navbar-wishlist,
+    .mobile-navbar-actions .navbar-cart {
+        width: 37px;
+        height: 37px;
+    }
+
+    .mobile-navbar-actions .navbar-wishlist i,
+    .mobile-navbar-actions .navbar-cart i {
+        font-size: 17px;
+    }
+
+    .mobile-navbar-actions .navbar-wishlist-count {
+        min-width: 18px;
+        height: 18px;
+        font-size: 8px;
+    }
+
+    .mohiniraj-navbar .navbar-toggler {
+        padding: 6px 8px;
+    }
+
+    .mobile-whatsapp .whatsapp-enquiry-btn {
+        padding: 11px 14px;
+        font-size: 13px;
+    }
+}
+
+/* =========================================
+   EXTRA SMALL MOBILE
+========================================= */
+
+@media (max-width: 360px) {
+
+    .mohiniraj-navbar .container {
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+
+    .mohiniraj-brand {
+        gap: 5px;
+    }
+
+    .brand-logo {
+        width: 34px;
+        height: 34px;
+    }
+
+    .brand-divider {
+        height: 27px;
+    }
+
+    .brand-title {
+        font-size: 19px;
+    }
+
+    .mobile-navbar-actions {
+        gap: 6px;
+    }
+
+    .mobile-navbar-actions .navbar-wishlist,
+    .mobile-navbar-actions .navbar-cart {
+        width: 34px;
+        height: 34px;
+    }
+
+    .mobile-navbar-actions .navbar-wishlist-count {
+        min-width: 17px;
+        height: 17px;
+        font-size: 8px;
+    }
+
+    .mohiniraj-navbar .navbar-toggler {
+        padding: 5px 7px;
     }
 }

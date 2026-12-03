@@ -1,55 +1,103 @@
 
 @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
 
+/* =========================================
+   TRENDING HEADER
+========================================= */
+
 .trending-header {
     background-color: #3F1219;
     width: 100%;
     padding: 13px 0;
     font-family: 'Plus Jakarta Sans', sans-serif;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1030;
+}
+
+.trending-header .container-fluid {
+    width: 100%;
 }
 
 .trending-header-inner {
     display: grid;
-    grid-template-columns: 1fr 2fr 1fr;
+    grid-template-columns: minmax(130px, 1fr) minmax(0, 2fr) minmax(130px, 1fr);
     align-items: center;
     gap: 15px;
+    width: 100%;
 }
 
-/* Trending Now */
+/* =========================================
+   TRENDING LABEL
+========================================= */
 
 .trending-label {
+    display: inline-flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 5px;
     color: #f4b53c;
     font-size: 13px;
     font-weight: 800;
     white-space: nowrap;
     letter-spacing: 0.2px;
+    text-decoration: none;
+    width: fit-content;
+    transition: color 0.3s ease;
+}
+
+.trending-label:hover {
+    color: #ffffff;
 }
 
 .trending-label i {
-    margin-right: 5px;
     font-size: 14px;
+    flex-shrink: 0;
 }
 
-/* Middle Design Slider */
+/* =========================================
+   MIDDLE DESIGN SLIDER
+========================================= */
 
 .trending-slider {
     text-align: center;
     min-width: 0;
+    width: 100%;
     overflow: hidden;
 }
 
 .trending-link {
-    display: inline-block;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    max-width: 100%;
     color: #ffffff;
     font-size: 13px;
     font-weight: 600;
     text-decoration: none;
     white-space: nowrap;
-    transition: opacity 0.25s ease, transform 0.25s ease;
+    transition:
+        opacity 0.25s ease,
+        transform 0.25s ease,
+        color 0.25s ease;
 }
 
 .trending-link:hover {
     color: #fbecd7;
+}
+
+.trending-link i {
+    color: #f4b53c;
+    font-size: 13px;
+    flex-shrink: 0;
+}
+
+.trending-link span {
+    overflow: hidden;
+    text-overflow: ellipsis;
 }
 
 .trending-link.changing {
@@ -57,14 +105,23 @@
     transform: translateY(8px);
 }
 
-/* View Collections */
+/* =========================================
+   VIEW COLLECTIONS
+========================================= */
 
 .trending-collections {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
     text-align: right;
     white-space: nowrap;
 }
 
 .trending-collections a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 6px;
     color: #fbecd7;
     font-size: 13px;
     font-weight: 600;
@@ -77,55 +134,101 @@
 }
 
 .trending-collections i {
-    margin-left: 5px;
+    font-size: 12px;
+    transition: transform 0.3s ease;
 }
 
-/* Tablet Responsive */
+.trending-collections a:hover i:last-child {
+    transform: translate(3px, -3px);
+}
 
-@media (max-width: 991px) {
+/* =========================================
+   LARGE LAPTOP
+========================================= */
+
+@media (max-width: 1199px) {
+
     .trending-header {
         padding: 12px 0;
     }
 
     .trending-header-inner {
-        grid-template-columns: auto 1fr auto;
-        gap: 10px;
+        grid-template-columns: minmax(120px, 1fr) minmax(0, 2fr) minmax(120px, 1fr);
+        gap: 12px;
     }
 
     .trending-label {
         font-size: 12px;
     }
 
-    .trending-link,
+    .trending-link {
+        font-size: 12px;
+    }
+
     .trending-collections a {
         font-size: 12px;
     }
+
 }
 
-/* Mobile Responsive */
+/* =========================================
+   TABLET
+========================================= */
 
-@media (max-width: 576px) {
+@media (max-width: 991px) {
+
     .trending-header {
         padding: 11px 0;
     }
 
+    .trending-header-inner {
+        grid-template-columns: minmax(105px, auto) minmax(0, 1fr) minmax(110px, auto);
+        gap: 10px;
+    }
+
+    .trending-label {
+        font-size: 11px;
+    }
+
+    .trending-link {
+        font-size: 11px;
+        gap: 5px;
+    }
+
+    .trending-collections a {
+        font-size: 11px;
+        gap: 4px;
+    }
+
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 576px) {
+
+    .trending-header {
+        padding: 10px 0;
+    }
+
     .trending-header .container-fluid {
-        padding-left: 10px !important;
-        padding-right: 10px !important;
+        padding-left: 12px !important;
+        padding-right: 12px !important;
     }
 
     .trending-header-inner {
         grid-template-columns: auto minmax(0, 1fr) auto;
-        gap: 7px;
+        gap: 8px;
     }
 
     .trending-label {
         font-size: 10px;
+        gap: 4px;
     }
 
     .trending-label i {
-        font-size: 11px;
-        margin-right: 2px;
+        font-size: 12px;
     }
 
     .trending-slider {
@@ -134,36 +237,93 @@
 
     .trending-link {
         font-size: 10px;
+        gap: 4px;
         max-width: 100%;
-        overflow: hidden;
-        text-overflow: ellipsis;
+    }
+
+    .trending-link i {
+        font-size: 10px;
     }
 
     .trending-collections a {
         font-size: 9px;
+        gap: 3px;
     }
 
-    .trending-collections i {
+    .trending-collections a i {
         display: none;
     }
+
 }
 
-/* Small Mobile */
+/* =========================================
+   SMALL MOBILE
+========================================= */
 
-@media (max-width: 360px) {
+@media (max-width: 400px) {
+
+    .trending-header .container-fluid {
+        padding-left: 9px !important;
+        padding-right: 9px !important;
+    }
+
     .trending-header-inner {
-        gap: 5px;
+        gap: 6px;
     }
 
     .trending-label {
         font-size: 9px;
     }
 
+    .trending-label i {
+        font-size: 11px;
+    }
+
     .trending-link {
+        font-size: 9px;
+    }
+
+    .trending-link i {
         font-size: 9px;
     }
 
     .trending-collections a {
         font-size: 8px;
     }
+
+}
+
+/* =========================================
+   EXTRA SMALL MOBILE
+========================================= */
+
+@media (max-width: 340px) {
+
+    .trending-header-inner {
+        grid-template-columns: auto minmax(0, 1fr) auto;
+        gap: 4px;
+    }
+
+    .trending-label {
+        font-size: 8px;
+        gap: 3px;
+    }
+
+    .trending-label i {
+        font-size: 10px;
+    }
+
+    .trending-link {
+        font-size: 8px;
+        gap: 3px;
+    }
+
+    .trending-link i {
+        font-size: 8px;
+    }
+
+    .trending-collections a {
+        font-size: 7px;
+    }
+
 }

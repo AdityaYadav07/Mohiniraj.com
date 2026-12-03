@@ -9,7 +9,7 @@ const posts = [
       'From lotus mandalas to classic Sanskar Bharti borders, here are five patterns that welcome guests beautifully.',
     author: 'Mohiniraj Rangoli Team',
     avatar: 'M',
-    link: '/blog.html'
+    link: '/pages/blog/five-rangoli-ideas-festive-entrance.html'
   },
   {
     index: '02',
@@ -21,7 +21,7 @@ const posts = [
       'A short care routine keeps polymer, acrylic and MDF stencils crisp season after season.',
     author: 'Mohiniraj Rangoli Team',
     avatar: 'M',
-    link: '/blog.html'
+    link: '/pages/blog/care-for-reusable-rangoli-stencil.html'
   },
   {
     index: '03',
@@ -33,7 +33,7 @@ const posts = [
       'Two living traditions, one shared spirit. Here is how to recognise and try both.',
     author: 'Mohiniraj Rangoli Team',
     avatar: 'M',
-    link: '/blog.html'
+    link: '/pages/blog/sanskar-bharti-to-kolam-beginner-guide.html'
   }
 ];
 

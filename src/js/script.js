@@ -126,18 +126,11 @@ export function initAboutCounters() {
 export function initBestsellers() {
   const section = document.querySelector('.bestseller-section');
 
-  if (!section) return;
+  if (!section || section.dataset.bestsellersReady === '1') return;
+
+  section.dataset.bestsellersReady = '1';
 
   const cards = section.querySelectorAll('.bs-card');
-  const storageKey = 'mohiniraj:wishlist';
-  let favorites = [];
-
-  try {
-    favorites = JSON.parse(localStorage.getItem(storageKey) || '[]');
-    if (!Array.isArray(favorites)) favorites = [];
-  } catch {
-    favorites = [];
-  }
 
   const showToast = (message) => {
     let toast = document.querySelector('.bs-toast');
@@ -182,45 +175,21 @@ export function initBestsellers() {
     if (!favBtn) return;
 
     const productName = card.querySelector('.bs-name')?.textContent.trim() || 'Product';
-    const icon = favBtn.querySelector('i');
 
-    const applyState = (isActive, notify = false) => {
-      favBtn.classList.toggle('is-active', isActive);
-      favBtn.setAttribute('aria-pressed', String(isActive));
-      favBtn.setAttribute('aria-label', isActive ? `Remove ${productName} from favorites` : `Add ${productName} to favorites`);
-      favBtn.setAttribute('title', isActive ? 'Remove from favorites' : 'Add to favorites');
-      favBtn.setAttribute('data-tooltip', isActive ? 'Remove from wishlist' : 'Add to wishlist');
-
-      if (icon) {
-        icon.classList.toggle('bi-heart-fill', isActive);
-        icon.classList.toggle('bi-heart', !isActive);
-      }
-
-      if (notify) {
-        showToast(isActive ? `${productName} added to your wishlist` : `${productName} removed from your wishlist`);
-      }
-    };
-
-    applyState(favorites.includes(productName));
-
+    // The shared wishlist store handles the actual toggle, badge count and
+    // button state. Here we only show a toast after the click has settled.
     favBtn.addEventListener('click', () => {
-      const isActive = !favBtn.classList.contains('is-active');
+      window.setTimeout(() => {
+        const isActive =
+          favBtn.classList.contains('is-active') ||
+          favBtn.classList.contains('is-wishlisted');
 
-      if (isActive) {
-        favorites.push(productName);
-      } else {
-        favorites = favorites.filter((item) => item !== productName);
-      }
-
-      favorites = [...new Set(favorites)];
-
-      try {
-        localStorage.setItem(storageKey, JSON.stringify(favorites));
-      } catch {
-        // Storage may be unavailable; UI state still works for this session.
-      }
-
-      applyState(isActive, true);
+        showToast(
+          isActive
+            ? `${productName} added to your wishlist`
+            : `${productName} removed from your wishlist`
+        );
+      }, 0);
     });
   });
 }

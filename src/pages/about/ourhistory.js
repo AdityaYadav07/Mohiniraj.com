@@ -92,7 +92,7 @@ export function OurHistoryPage() {
                   Explore Stencils
                   <i class="bi bi-arrow-right" aria-hidden="true"></i>
                 </a>
-                <a href="/#contact" class="oh-btn oh-btn-outline">
+                <a href="/contact.html" class="oh-btn oh-btn-outline">
                   Visit Our Studio
                   <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
                 </a>
@@ -238,7 +238,7 @@ export function OurHistoryPage() {
                 <i class="bi bi-grid" aria-hidden="true"></i>
                 Shop Stencils
               </a>
-              <a href="/#contact" class="oh-btn oh-btn-light-outline">
+              <a href="/contact.html" class="oh-btn oh-btn-light-outline">
                 <i class="bi bi-telephone" aria-hidden="true"></i>
                 Contact Us
               </a>

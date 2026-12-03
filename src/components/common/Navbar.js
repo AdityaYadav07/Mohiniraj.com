@@ -1,8 +1,9 @@
+
 import logo from '../../assets/logo.webp';
 
 export function Navbar() {
   return `
-    <nav class="mohiniraj-navbar navbar navbar-expand-lg">
+    <nav class="mohiniraj-navbar navbar navbar-expand-xl">
       <div class="container">
 
         <!-- Brand -->
@@ -13,14 +14,27 @@ export function Navbar() {
           <span class="brand-title">मोहिनीराज</span>
         </a>
 
-        <!-- Mobile Actions: Cart + Toggle -->
+        <!-- Mobile & Tablet Actions -->
         <div class="mobile-navbar-actions">
 
+          <!-- Wishlist -->
+          <a
+            href="/wishlist.html"
+            class="navbar-wishlist"
+            aria-label="Wishlist"
+            title="My Wishlist"
+          >
+            <i class="bi bi-heart"></i>
+            <span class="navbar-wishlist-count" aria-live="polite">0</span>
+          </a>
+
+          <!-- Cart -->
           <a href="/cart.html" class="navbar-cart" aria-label="Shopping Cart">
             <i class="bi bi-bag"></i>
             <span class="navbar-cart-count">0</span>
           </a>
 
+          <!-- Toggle -->
           <button
             class="navbar-toggler"
             type="button"
@@ -70,17 +84,21 @@ export function Navbar() {
               </a>
 
               <ul class="dropdown-menu mohiniraj-dropdown">
+
                 <li>
                   <a class="dropdown-item" href="/our-history.html">
-                    <i class="bi bi-clock-history"></i> Our History
+                    <i class="bi bi-clock-history"></i>
+                    Our History
                   </a>
                 </li>
 
                 <li>
                   <a class="dropdown-item" href="/why-mohiniraj.html">
-                    <i class="bi bi-star"></i> Why Mohiniraj
+                    <i class="bi bi-star"></i>
+                    Why Mohiniraj
                   </a>
                 </li>
+
               </ul>
             </li>
 
@@ -105,13 +123,26 @@ export function Navbar() {
           <!-- Desktop Actions -->
           <div class="navbar-actions desktop-navbar-actions">
 
+            <!-- Wishlist -->
+            <a
+              href="/wishlist.html"
+              class="navbar-wishlist"
+              aria-label="Wishlist"
+              title="My Wishlist"
+            >
+              <i class="bi bi-heart"></i>
+              <span class="navbar-wishlist-count" aria-live="polite">0</span>
+            </a>
+
+            <!-- Cart -->
             <a href="/cart.html" class="navbar-cart" aria-label="Shopping Cart">
               <i class="bi bi-bag"></i>
               <span class="navbar-cart-count">0</span>
             </a>
 
+            <!-- WhatsApp -->
             <a
-              href="https://wa.me/91YOURNUMBER"
+              href="https://wa.me/918530444266?text=Hello%20Mohiniraj%20Rangoli!%20I%20would%20like%20to%20enquire%20about%20your%20rangoli%20stencils."
               target="_blank"
               rel="noopener noreferrer"
               class="whatsapp-enquiry-btn"
@@ -122,10 +153,10 @@ export function Navbar() {
 
           </div>
 
-          <!-- Mobile WhatsApp -->
+          <!-- Mobile & Tablet WhatsApp -->
           <div class="mobile-whatsapp">
             <a
-              href="https://wa.me/91YOURNUMBER"
+              href="https://wa.me/918530444266?text=Hello%20Mohiniraj%20Rangoli!%20I%20would%20like%20to%20enquire%20about%20your%20rangoli%20stencils."
               target="_blank"
               rel="noopener noreferrer"
               class="whatsapp-enquiry-btn"
@@ -142,41 +173,53 @@ export function Navbar() {
 }
 
 export function initNavbar() {
-  if (!window.matchMedia('(min-width: 992px)').matches) return;
+  const dropdowns = document.querySelectorAll(
+    '.mohiniraj-navbar .nav-item.dropdown'
+  );
 
-  document
-    .querySelectorAll('.mohiniraj-navbar .nav-item.dropdown')
-    .forEach((item) => {
-      const trigger = item.querySelector('.dropdown-toggle');
-      const menu = item.querySelector('.dropdown-menu');
+  dropdowns.forEach((item) => {
+    if (item.dataset.dropdownInitialized === 'true') return;
 
-      if (!trigger || !menu) return;
+    item.dataset.dropdownInitialized = 'true';
 
-      let closeTimer;
+    const trigger = item.querySelector('.dropdown-toggle');
+    const menu = item.querySelector('.dropdown-menu');
 
-      const open = () => {
-        window.clearTimeout(closeTimer);
-        menu.classList.add('show');
-        trigger.setAttribute('aria-expanded', 'true');
-      };
+    if (!trigger || !menu) return;
 
-      const close = () => {
-        window.clearTimeout(closeTimer);
+    let closeTimer;
 
-        closeTimer = window.setTimeout(() => {
-          menu.classList.remove('show');
-          trigger.setAttribute('aria-expanded', 'false');
-        }, 140);
-      };
+    const isDesktop = () => window.matchMedia('(min-width: 1200px)').matches;
 
-      item.addEventListener('mouseenter', open);
-      item.addEventListener('mouseleave', close);
+    const open = () => {
+      if (!isDesktop()) return;
 
-      // Keyboard users get the same behaviour on focus
-      item.addEventListener('focusin', open);
+      window.clearTimeout(closeTimer);
 
-      item.addEventListener('focusout', (event) => {
-        if (!item.contains(event.relatedTarget)) close();
-      });
+      menu.classList.add('show');
+      trigger.setAttribute('aria-expanded', 'true');
+    };
+
+    const close = () => {
+      if (!isDesktop()) return;
+
+      window.clearTimeout(closeTimer);
+
+      closeTimer = window.setTimeout(() => {
+        menu.classList.remove('show');
+        trigger.setAttribute('aria-expanded', 'false');
+      }, 140);
+    };
+
+    item.addEventListener('mouseenter', open);
+    item.addEventListener('mouseleave', close);
+
+    item.addEventListener('focusin', open);
+
+    item.addEventListener('focusout', (event) => {
+      if (!item.contains(event.relatedTarget)) {
+        close();
+      }
     });
+  });
 }
